@@ -1,6 +1,6 @@
 ---
 name: ai-free-design
-description: "Design web pages, landing pages, diagrams, documents and image prompts that do not look AI generated. Use before and while making any visual output: brief first, three distinct directions approved before building, banned decorations (eyebrow labels above headings, one italic word in a headline, 01/02/03 section numbers, everything in bordered cards, trailing arrows on links and buttons, 'Less X. More Y.' slogans), colors taken from real product material, and a self check of 35 items on the rendered result. 한국어: AI 티 안 나는 디자인, 디자인 규칙, 무드보드 세 안, 35개 검수."
+description: "Design web pages, landing pages, diagrams, documents and image prompts that do not look AI generated. Use before and while making any visual output: brief first, three distinct directions approved before building, banned decorations (eyebrow labels above headings, one italic word in a headline, 01/02/03 section numbers, everything in bordered cards, trailing arrows on links and buttons, 'Less X. More Y.' slogans), colors and fonts taken only from material the user provides, and a self check of 35 items on the rendered result. 한국어: AI 티 안 나는 디자인, 디자인 규칙, 무드보드 세 안, 35개 검수."
 license: MIT
 ---
 
@@ -19,7 +19,7 @@ license: MIT
 
 - 화면마다 시각적 주인공은 하나
 - 금지 장식 다섯 가지는 어떤 매체에서도 쓰지 않음
-- 색은 실제 제품 화면, 브랜드, 사진에서 뽑고 강조색의 용도를 먼저 정함
+- 색과 서체는 사용자가 준 제품 화면, 브랜드 자료, 사진에서 가져오고 강조색의 용도를 먼저 정함
 - 구현 전에 서로 다른 방향 세 안을 내고 확정을 받음
 - 끝나면 렌더링한 결과를 직접 보고 35개 항목으로 검수
 
@@ -29,6 +29,7 @@ license: MIT
    - 독자, 사용 목적, 읽고 행동하는 순서, 브랜드 제약을 짧게 정리
    - 대화나 프로젝트 파일에 이미 있는 정보는 다시 묻지 않음
    - 프로젝트에 `DESIGN-RULES.md`가 있으면 먼저 읽고 그 제약을 따름
+   - 색과 서체 값은 사용자가 준 제품 화면, 브랜드 자료, 사진과 `DESIGN-RULES.md`에서만 가져옴. 공개 웹사이트를 스스로 내려받아 값을 뽑지 않고, 자료가 없으면 사용자에게 물음
 2. 방향 세 안
    - 안마다 구도와 시각적 참고점, 제목과 본문의 서체와 굵기, 배경색과 강조색, 실제 내용의 배치 예시를 보여 줌
    - 색만 바꾼 안은 다른 안으로 세지 않음
@@ -67,7 +68,7 @@ license: MIT
 - 분위기용 영문 문구를 넣지 않음
 
 색과 이미지
-- 색 체계는 실제 제품, 브랜드, 사진에서 뽑음
+- 색 체계는 사용자가 준 제품 화면, 브랜드 자료, 사진에서 뽑음
 - 강조색의 용도를 미리 정함
 - 의미 없는 그라데이션, 흐린 구체, 유리 질감, 발광 효과를 쓰지 않음
 - AI 회사라는 이유로 뇌, 회로, 빛나는 지구, 추상 네트워크 그림을 쓰지 않음
@@ -110,10 +111,10 @@ license: MIT
 
 ## 이미지 생성 프롬프트
 
-- 프롬프트에 브랜드의 실제 색과 실제 피사체를 적음
+- 프롬프트에 사용자가 준 자료의 브랜드 색과 실제 피사체를 적음
 - 뇌, 회로, 빛나는 지구, 추상 네트워크, 발광, 유리 질감, 흐린 구체를 넣지 않고 금지어로도 명시
 - 글을 얹을 자리를 정해 구도를 지시
-- 이미지가 본문과 다른 정보를 전하게 함
+- 장식을 덜어 내도 누가 무엇을 하는지(제품 목적)가 그림 안에서 읽히게 함. 주체와 행위의 대상을 함께 그리고, 본문과 다른 정보를 전함
 - 사진과 삽화의 비율, 해상도, 잘림을 결과에서 확인
 - 의미 있는 이미지에는 핵심을 말하는 대체 텍스트를 씀
 
