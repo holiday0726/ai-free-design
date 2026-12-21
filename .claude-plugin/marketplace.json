@@ -1,0 +1,15 @@
+{
+  "name": "ai-free-design",
+  "description": "ai-free-design 마켓플레이스",
+  "owner": { "name": "holiday0726" },
+  "plugins": [
+    {
+      "name": "ai-free-design",
+      "description": "AI가 만든 티가 나지 않게 디자인하는 스킬. 금지 장식, 방향 세 안 확정, 35개 항목 검수 포함.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": { "name": "holiday0726" },
+      "license": "MIT"
+    }
+  ]
+}

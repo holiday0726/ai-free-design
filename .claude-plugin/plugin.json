@@ -1,0 +1,10 @@
+{
+  "name": "ai-free-design",
+  "description": "AI가 만든 티가 나지 않게 화면, 도식, 문서, 이미지 프롬프트를 만드는 스킬. 금지 장식, 방향 세 안 확정, 35개 항목 검수를 담았다.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/holiday0726/ai-free-design",
+  "repository": "https://github.com/holiday0726/ai-free-design",
+  "keywords": ["skills", "design", "web", "diagram", "korean"],
+  "author": { "name": "holiday0726" },
+  "license": "MIT"
+}
